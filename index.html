@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TTS Matematika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HOME / BERANDA -->
+  <div id="homeScreen" class="screen active">
+    <img src="icon.png" alt="icon" class="app-icon">
+    <h1 class="title">TTS Matematika</h1>
+    <p class="subtitle">Belajar berhitung sambil bermain</p>
+    <div class="home-buttons">
+      <button id="btnStart" class="btn primary">Mulai</button>
+
+    </div>
+  </div>
+
+  <!-- LEVEL SELECT -->
+  <div id="levelSelectScreen" class="screen">
+    <h2>Pilih Level</h2>
+    <div id="levelContainer" class="level-grid"></div>
+    <div class="level-actions">
+      <button id="btnBackFromLevels" class="btn">Kembali</button>
+      <button id="btnResetProgress" class="btn warn">Reset Progress</button>
+    </div>
+    <p id="allDoneMsg" class="all-done hidden">🎉 Semua level telah selesai!</p>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="screen">
+    <div class="game-header">
+      <button id="btnBackToLevels" class="btn">⟵ Level</button>
+      <h2 id="gameTitle">Level 1</h2>
+      <div></div>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div class="controls-row">
+      <input id="answerInput" placeholder="Masukkan jawaban..." inputmode="numeric" />
+      <button id="btnSubmit" class="btn primary">Cek</button>
+    </div>
+
+    <div class="game-actions">
+      <button id="btnRestart" class="btn">Ulang Level</button>
+      <button id="btnNext" class="btn primary" disabled>Next Level</button>
+    </div>
+
+    <p id="gameMessage" class="message"></p>
+  </div>
+
+  <!-- POPUP (informasi) -->
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-box">
+      <p id="overlayText"></p>
+      <button id="overlayClose" class="btn">Tutup</button>
+    </div>
+  </div>
+
+  <!-- scripts -->
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
